@@ -98,8 +98,7 @@ I focus on writing **clean, maintainable code**, crafting **smooth UI experience
 
 - 🧩 **OpenCV** – Image processing for OMR/bubble sheet recognition  
 - 🌐 **WordPress** – Workshops on website creation and content platforms  
-- 👨‍🏫 **Workshops/Webinars** – Full-stack, Vibe coding, WordPress, and web fundamentals  
-- 💬 Strong communication & mentoring skills with **4.5/5 avg. student satisfaction**  
+- 👨‍🏫 **Workshops/Webinars** – Full-stack, Vibe coding, WordPress, and web fundamentals 
 
 ---
 
@@ -151,18 +150,6 @@ I focus on writing **clean, maintainable code**, crafting **smooth UI experience
 
 ---
 
-### 🧮 OMR Scanner — Automated Exam Evaluation
-
-- Developed a **Flask-based web app** using **Python, Flask, and OpenCV**  
-- Implemented secure upload for:
-  - Official answer key  
-  - Multiple candidate answer sheets  
-- Used **OpenCV** to detect filled circles and auto-compare answers  
-- Built a responsive frontend with **HTML, CSS, Vanilla JS**, plus a **loading spinner** and clean results UI  
-- Provided granular stats: correct, incorrect, and unanswered questions, making it a **full-feature bubble sheet grading tool** 
-
----
-
 ### 📝 DevBlog — Developer Blogging Platform
 
 - Built **DevBlog** using **Django + Django Templates + PostgreSQL**  
@@ -189,19 +176,19 @@ I focus on writing **clean, maintainable code**, crafting **smooth UI experience
 <div align="center">
 
 <!-- Profile views (optional) -->
-<img src="https://komarev.com/ghpvc/?username=<L-O-R>&style=flat-square" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=L-O-R&style=flat-square" alt="Profile views" />
 
 <!-- Main stats card -->
 <br/>
-<img src="https://github-readme-stats.vercel.app/api?username=<L-O-R>&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=transparent" alt="Lokesh's GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=L-O-R&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=transparent" alt="Lokesh's GitHub stats" />
 
 <!-- Top languages -->
 <br/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=<L-O-R>&layout=compact&hide_border=true&theme=transparent" alt="Top Languages" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=L-O-R&layout=compact&hide_border=true&theme=transparent" alt="Top Languages" />
 
 <!-- Streak stats -->
 <br/>
-<img src="https://github-readme-streak-stats.herokuapp.com?user=<L-O-R>&theme=transparent&hide_border=true" alt="GitHub Streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com?user=L-O-R&theme=transparent&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
